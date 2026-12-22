@@ -1,0 +1,13 @@
+title: Howard He
+description: Personal website and writing by Howard He.
+url: "https://howardhe-dev.github.io"
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+permalink: /blog/:year/:month/:day/:title/
+
+theme: minima
